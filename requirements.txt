@@ -1,3 +1,5 @@
 streamlit==1.52.2
-snowflake-snowpark-python==1.55.1
+snowflake-snowpark-python[pandas]==1.55.1
 snowflake-connector-python>=4.4.0,<5.0.0
+requests
+pandas
